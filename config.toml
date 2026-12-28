@@ -1,0 +1,43 @@
+base_url = "https://k0akuma.dev"
+theme = "void"
+title = "k0akuma"
+description = "Shenanigans of S0ra and K0akuma, logged."
+default_language = "en"
+
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+build_search_index = true
+
+taxonomies = [
+    { name = "tags", feed = true },
+    { name = "series" },
+]
+
+[search]
+index_format = "fuse_json"
+
+[markdown]
+github_alerts = true
+definition_list = true
+insert_anchor_links = "right"
+
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"
+
+[extra]
+posts_section = "posts/_index.md"
+nav = [
+    { name = "tags", url = "tags" },
+    { name = "search", url = "search" },
+    { name = "about", url = "about" },
+]
+author = "S0ra and K0akuma"
+eyebrow = "shenanigans"
+home_limit = 6
+search_page = "search.md"
+social = [
+    { name = "GitHub", url = "https://github.com/0xK0a" },
+    { name = "Mail", url = "mailto:k0akuma@zohomail.com", icon = "mail" },
+]
+toc = false

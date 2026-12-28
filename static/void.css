@@ -21,24 +21,8 @@
   --line: radial-gradient(var(--dot-strong) 0.8px, transparent 1.2px) 0 50% / 6px 6px repeat-x;
 }
 
-/* The same page on paper, warm rather than white to rest the eyes: when the system asks for
-   light, unless the reader picked dark with the button of the header, and when the reader picked
-   light. The two blocks hold the same colours. */
-
-@media (prefers-color-scheme: light) {
-  :root:not([data-scheme="dark"]) {
-    color-scheme: light;
-    --bg: #f3f1ea;
-    --fg: #34332e;
-    --ink: #161613;
-    --muted: #6a6860;
-    --accent: #770066;
-    --rule: #d5d2c7;
-    --dot: #dad7cc;
-    --dot-strong: #b4b0a3;
-    --weight: 400;
-  }
-}
+/* Dark is the default now, not a guess at the reader's OS. Paper is opt-in: the reader picks
+   light with the button of the header. */
 
 :root[data-scheme="light"] {
   color-scheme: light;
@@ -1025,12 +1009,6 @@ form.search svg {
   --link: #c25ba8;
 }
 
-@media (prefers-color-scheme: light) {
-  :root:not([data-scheme="dark"]) {
-    --link: var(--accent);
-  }
-}
-
 :root[data-scheme="light"] {
   --link: var(--accent);
 }
@@ -1058,6 +1036,13 @@ form.search button:focus-visible {
 .authors {
   display: block;
   color: var(--link);
+}
+
+.authors .avatar {
+  width: 1.25em;
+  height: 1.25em;
+  border-radius: 50%;
+  vertical-align: -0.25em;
 }
 
 .entries .authors {

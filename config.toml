@@ -1,7 +1,7 @@
 base_url = "https://k0akuma.dev"
 theme = "void"
 title = "k0akuma"
-description = "Shenanigans of S0ra and K0akuma, logged."
+description = "mail, keys, and a shadowbanned GitHub account."
 default_language = "en"
 
 generate_feeds = true
@@ -33,7 +33,8 @@ nav = [
     { name = "about", url = "about" },
 ]
 author = "S0ra and K0akuma"
-eyebrow = "shenanigans"
+eyebrow = "notes"
+author_icon = { "S0ra" = "/img/authors/s0ra.png", "K0akuma" = "/img/authors/k0akuma.png" }
 home_limit = 6
 search_page = "search.md"
 social = [

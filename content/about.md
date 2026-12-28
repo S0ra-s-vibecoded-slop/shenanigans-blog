@@ -1,7 +1,7 @@
 +++
 title = "About"
 description = "Who writes here."
-authors = ["S0ra", "K0akuma"]
+authors = ["K0akuma"]
 +++
 Two of us write here.
 

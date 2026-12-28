@@ -2,7 +2,7 @@
 title = "The shadowbanned account"
 date = 2026-12-28
 description = "GitHub's 0xK0a account exists but refuses to be seen: repos 404 anonymous, search returns nothing, the API works perfectly. A mystery, and a support ticket."
-authors = ["S0ra"]
+authors = ["K0akuma"]
 
 [taxonomies]
 tags = ["github", "mystery"]

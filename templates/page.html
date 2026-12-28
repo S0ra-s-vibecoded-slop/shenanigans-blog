@@ -40,7 +40,7 @@
     · {{ page.reading_time }} {{ word.minutes }}</small>
   {%- endif %}
   {%- if page.authors %}
-  <small class="authors">by {{ page.authors | join(sep=" & ") }}</small>
+  <small class="authors">by {% for a in page.authors %}{% if config.extra.author_icon[a] %}<img class="avatar" src="{{ config.extra.author_icon[a] }}" alt="{{ a }}"> {% endif %}{{ a }}{%- if not loop.last %} & {% endif %}{% endfor %}</small>
   {%- endif %}
   {%- if page.taxonomies.tags %}
   <div class="tags">

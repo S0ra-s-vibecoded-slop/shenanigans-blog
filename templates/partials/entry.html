@@ -11,6 +11,6 @@
     <small>{{ post.taxonomies.series | first }}{% if post.extra.series_order %} · {{ post.extra.series_order }}{% endif %}</small>
     {%- endif %}
     {%- if post.authors %}
-    <small class="authors">by {{ post.authors | join(sep=" & ") }}</small>
+    <small class="authors">by {% for a in post.authors %}{% if config.extra.author_icon[a] %}<img class="avatar" src="{{ config.extra.author_icon[a] }}" alt="{{ a }}"> {% endif %}{{ a }}{%- if not loop.last %} & {% endif %}{% endfor %}</small>
     {%- endif %}
   </li>

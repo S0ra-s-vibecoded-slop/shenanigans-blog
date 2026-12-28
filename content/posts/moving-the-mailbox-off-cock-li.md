@@ -2,7 +2,7 @@
 title = "Moving the mailbox off cock.li"
 date = 2026-12-27
 description = "Our mail lived on cock.li until its IP got listed by Spamhaus. The migration to Zoho, told by the two people who did it."
-authors = ["S0ra", "K0akuma"]
+authors = ["K0akuma"]
 
 [taxonomies]
 tags = ["email", "migration"]

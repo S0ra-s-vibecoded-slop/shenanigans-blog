@@ -756,29 +756,31 @@ article > .lede {
   color: var(--muted);
 }
 
-/* The link of a heading to itself, when the site asks Zola for one: a mark that shows with the
-   heading under the pointer, and always where there is no pointer */
+/* The link of a heading to itself, when the site asks Zola for one: the hash always visible,
+   the dots only under the pointer */
 
 .zola-anchor {
-  margin-inline: 8px;
+  margin-right: 8px;
   color: var(--muted);
-  text-decoration: none;
-  opacity: 0;
+  text-decoration-line: none;
 }
 
 .zola-anchor::before {
   content: "#";
 }
 
-:is(h1, h2, h3, h4, h5, h6):hover > .zola-anchor,
-.zola-anchor:focus-visible {
-  opacity: 1;
+/* Inside a note the headings live under .prose, where `.prose a` would paint the hash with the
+   link color and its dots. The anchor keeps its own face. */
+
+.prose .zola-anchor {
+  text-decoration-line: none;
 }
 
-@media (hover: none) {
-  .zola-anchor {
-    opacity: 1;
-  }
+/* The dots belong to the hover, not to the resting state */
+
+.zola-anchor:hover {
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
 }
 
 /* An alert, written `> [!NOTE]`: a block marked by a square and the name of its kind */

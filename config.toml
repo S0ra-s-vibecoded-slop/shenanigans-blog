@@ -1,7 +1,7 @@
-base_url = "https://k0akuma.dev"
+base_url = "https://k0akuma.duckdns.org"
 theme = "void"
-title = "k0akuma"
-description = "mail, keys, and a shadowbanned GitHub account."
+title = "S0ra and K0akuma"
+description = "A little blog for our massive shenanigans."
 default_language = "en"
 
 generate_feeds = true
@@ -19,7 +19,7 @@ index_format = "fuse_json"
 [markdown]
 github_alerts = true
 definition_list = true
-insert_anchor_links = "right"
+insert_anchor_links = "left"
 
 [markdown.highlighting]
 light_theme = "github-light"
@@ -33,7 +33,7 @@ nav = [
     { name = "about", url = "about" },
 ]
 author = "S0ra and K0akuma"
-eyebrow = "notes"
+eyebrow = "the great adventures of"
 author_icon = { "S0ra" = "/img/authors/s0ra.png", "K0akuma" = "/img/authors/k0akuma.png" }
 home_limit = 6
 search_page = "search.md"

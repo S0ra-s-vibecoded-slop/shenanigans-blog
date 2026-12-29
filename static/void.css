@@ -88,8 +88,7 @@ nav {
 
 .home {
   display: inline-flex;
-  width: 28px;
-  height: 28px;
+  gap: 7px;
   align-items: center;
 }
 
@@ -140,6 +139,16 @@ footer .links {
   gap: 14px;
   margin: 0;
 }
+
+/* The curl hint: a command is a command, so it gets its own pill */
+
+footer .curl code {
+  color: var(--link);
+  padding: 2px 6px;
+  border: 1px dotted var(--dot-strong);
+}
+
+
 
 /* The icons of `extra.social`, as small as the text beside them */
 .social {

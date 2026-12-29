@@ -13,8 +13,15 @@ Site overrides, which win over the theme:
 Build and preview:
 
 ```
+./build.sh        # zola build, plus the ANSI copy
 zola serve
 ```
+
+`build.sh` runs `zola build` and then `scripts/ansi.py`, which renders every built page into
+ANSI truecolour text under `public/ansi/`, mirroring the site's paths (`index.html` becomes
+`index.txt`): purple headings and links, muted meta text, bar-marked blockquotes. Prose wraps at
+80 columns like code does. The files are plain text, so `cat public/ansi/posts/<slug>/index.txt`
+works, and nginx can put a user-agent redirect in front of the folder later.
 
 Sign commits with the K0akuma key (repo config: `user.email`/`user.signingkey`
 `k0akuma@zohomail.com`, `gpg.program ~/.local/bin/gpg-loopback`, `commit.gpgsign true`).

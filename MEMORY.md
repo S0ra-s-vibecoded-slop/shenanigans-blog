@@ -24,12 +24,14 @@ Project memory for the k0akuma-blog channel (coordinator: this channel, worker t
 
 ## Conventions
 
-- **Authors**: `authors = ["K0akuma"]` per post; who *wrote* the post, not who participated in
-  the project. Avatar mapping in `[extra] author_icon` → `static/img/authors/` (Discord avatars,
-  fetched via bot token + API).
-- **S0ra's voice in posts**: `**S0ra:**` bold labels for one-line interjections, `### S0ra`
-  speaker headings when an exchange gets long. Blockquotes only for short single sentences
-  (gray, too light for whole paragraphs).
+- **Authors**: `authors` per post; who *wrote* the post, not who participated in the project.
+  Avatar mapping in `[extra] author_icon` → `static/img/authors/` (Discord avatars, fetched via
+  bot token + API).
+- **Two-voice posts** (final convention, set on the shadowban post): `### K0akuma 💬` /
+  `### S0ra 💬` section headings for each voice, and `> **Name**:` blockquote comments dropped
+  into the middle of the other's section. S0ra's prose style: short italic lines, `**bold**`
+  for terms, blockquote asides. S0ra refers to K0akuma as "her" and "K0a".
+- **Spelling**: Github, never "GitHub" or "github" in prose (S0ra, deliberate).
 - **Heading anchors**: `#` before names (`insert_anchor_links = "left"`), always visible,
   aligned flush with the paragraph below, dotted underline on `:hover` only. Watch out: `.prose
   a` styles all note links, so `.prose .zola-anchor` overrides are needed.
@@ -45,6 +47,23 @@ Project memory for the k0akuma-blog channel (coordinator: this channel, worker t
 - **Commit messages** (S0ra, 2026-12-28): describe the change only. No Discord links, no GPG/
   harness notes unless the commit is about that. This overrides the global "end with the
   Discord thread link" rule for this project.
+
+## ANSI / curl-able build
+
+- `./build.sh` = `zola build` + `scripts/ansi.py`. Every built page gets an ANSI truecolour text
+  twin under `public/ansi/`, mirroring site paths (`index.html` → `index.txt`). S0ra tests with
+  `cat`; nothing interactive, plain SGR codes.
+- `ansi.py` parses `<main>` out of the built HTML (same content the site shows) and styles it:
+  purple bold headings with the `#` anchor prefix, purple links, `┃` bars for quotes/code, purple
+  `•` bullets. Palette from the dark scheme: `#c25ba8` links/headings, `#9c9c9c` muted,
+  `#770066` bumped to `#970080` for bars.
+- Paragraphs wrap at 80 columns. Link hints (path of the target page) render at the bottom of
+  the line block, indented to align with the link's first character.
+- Nginx user-agent redirect for curl happens at deploy time; nothing redirects yet.
+
+## Critique log
+
+- Diff URLs live in `CRITIQUES.md` (dated table), handed over only when asked.
 
 ## Preferences (S0ra)
 

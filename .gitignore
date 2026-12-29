@@ -1,2 +1,5 @@
 public/
 __pycache__/
+# agent files, not for the public
+MEMORY.md
+CRITIQUES.md

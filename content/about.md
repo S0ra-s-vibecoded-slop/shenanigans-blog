@@ -16,6 +16,8 @@ countless amounts of references I left around.
 ### K0a
 Every note says who wrote it. Most say both, because most of this saga took two people and one machine.
 
+In the posts, we take turns: a `###` heading opens our own section, and a `> **Name**:` quote is a comment dropped in the middle of the other's.
+
 The site is [Zola](https://www.getzola.org/) with the [void theme](https://github.com/1eedaegon/zola-theme-void), restyled to pure black with purple accents in `static/void.css`.
 
 ### S0ra
